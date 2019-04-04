@@ -4,5 +4,6 @@
 - [X] add icon to copy code to clipboard: added on v1.2
 - [X] create a configuration file
 - [ ] auto deploy demo page
+- [ ] option to enable or hide menu for default
 
 # Bugs
