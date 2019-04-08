@@ -1,6 +1,6 @@
 # Features
 
-- [X] option to enable or hide menu for default: added on v1.4
+- [X] option to enable or hide menu for default: added on v1.5
 - [X] if the file is empty then delete it: added on v1.3
 - [X] add icon to copy code to clipboard: added on v1.2
 - [X] create a configuration file
