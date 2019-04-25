@@ -8,6 +8,8 @@
 - [ ] auto save after X seconds
 - [ ] add iframe option
 - [ ] auto deploy demo page
+- [ ] create alternative style, [example](https://www.irondb.io/docs/installation.html#system-tuning) 
+
 
 
 # Bugs
