@@ -4,5 +4,6 @@
 - [ ] add iframe option
 - [ ] auto deploy demo page
 - [ ] create alternative style, [example](https://www.irondb.io/docs/installation.html#system-tuning) 
+- [ ] make TAB work on edit panel
 
 # Bugs
