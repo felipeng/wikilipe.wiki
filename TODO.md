@@ -7,3 +7,5 @@
 - [ ] make TAB work on edit panel
 
 # Bugs
+
+- [ ] investigate why edit menu shows half way
